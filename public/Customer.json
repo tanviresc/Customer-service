@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Login page not loading",
+    "description": "Customer reports that the login page freezes on Chrome browser.",
+    "customer": "John Smith",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-10-25"
+  },
+  {
+    "id": 2,
+    "title": "Payment failed error",
+    "description": "Customer unable to complete payment using credit card. Shows 'Transaction declined'.",
+    "customer": "Emily Johnson",
+    "priority": "Critical",
+    "status": "In-Progress",
+    "createdAt": "2025-10-26"
+  },
+  {
+    "id": 3,
+    "title": "Broken image on homepage",
+    "description": "Main banner image not displaying properly on Safari browser.",
+    "customer": "Michael Brown",
+    "priority": "Low",
+    "status": "In-Progress",
+    "createdAt": "2025-10-20"
+  },
+  {
+    "id": 4,
+    "title": "Forgot password link not working",
+    "description": "Link redirects to a blank page after clicking ‘Forgot Password’.",
+    "customer": "Sarah Lee",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-10-27"
+  },
+  {
+    "id": 5,
+    "title": "Delayed order confirmation email",
+    "description": "Customer did not receive confirmation email for over 24 hours after placing order.",
+    "customer": "David Miller",
+    "priority": "Medium",
+    "status": "In-Progress",
+    "createdAt": "2025-10-24"
+  },
+  {
+    "id": 6,
+    "title": "App crashing on launch",
+    "description": "Mobile app crashes immediately after tapping the icon on Android 13.",
+    "customer": "Olivia Davis",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-10-28"
+  },
+  {
+    "id": 7,
+    "title": "Incorrect billing amount",
+    "description": "Invoice shows an additional charge that wasn’t part of the order.",
+    "customer": "William Taylor",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-10-25"
+  },
+  {
+    "id": 8,
+    "title": "Slow website performance",
+    "description": "Pages taking too long to load, especially during checkout.",
+    "customer": "Sophia Martinez",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-10-22"
+  },
+  {
+    "id": 9,
+    "title": "Feature request: Dark mode",
+    "description": "Customer suggested adding a dark mode for better night-time usability.",
+    "customer": "Daniel Wilson",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2025-10-18"
+  },
+  {
+    "id": 10,
+    "title": "Refund request for duplicate order",
+    "description": "Customer accidentally placed two identical orders and wants a refund for one.",
+    "customer": "Grace Thomas",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-10-21"
+  },
+  {
+    "id": 11,
+    "title": "Unable to update profile picture",
+    "description": "Upload button does not respond after selecting an image.",
+    "customer": "Ethan Moore",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-10-29"
+  },
+  {
+    "id": 12,
+    "title": "Chat support not connecting",
+    "description": "Live chat shows ‘Agent unavailable’ during business hours.",
+    "customer": "Isabella Anderson",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-10-26"
+  },
+  {
+    "id": 13,
+    "title": "Subscription auto-renew issue",
+    "description": "Subscription renewed without customer consent; refund requested.",
+    "customer": "James Taylor",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-10-23"
+  },
+  {
+    "id": 14,
+    "title": "404 error on support page",
+    "description": "Customer cannot access the ‘Contact Us’ page; returns a 404 error.",
+    "customer": "Charlotte White",
+    "priority": "Medium",
+    "status": "Closed",
+    "createdAt": "2025-10-19"
+  },
+  {
+    "id": 15,
+    "title": "Notification settings not saving",
+    "description": "Changes to email notification preferences are not persisting after refresh.",
+    "customer": "Benjamin Harris",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-10-30"
+  }
+]
